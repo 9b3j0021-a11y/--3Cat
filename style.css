@@ -1,0 +1,1691 @@
+#RainBow{
+	opacity:0.5;
+	position:absolute;
+	width:350%;
+	height:120%;
+	background: url(image/bg_Rainbow.png);
+	background-size:100%;
+	background-repeat:no-repeat; 
+	left:0%;
+	bottom:-10%;/*84%*/
+	z-index:0;	  
+}
+/* 設定body */
+body {
+	/*
+	overflow-Y右邊垂直捲軸 設為hidden隱藏
+	background-color背景底色 設為#000黑色
+	font-family網頁字型 設為Microsoft JhengHei, Arial 微軟正黑體,Arial
+	*/	
+	overflow-Y:hidden;
+    background-color: #000;
+    text-align: center;    
+    font-family: Microsoft JhengHei, Arial;    
+}
+
+/* 設定內容顯示區域 */
+#content {
+	/*
+	min-height最小高度 設為100%
+	list-style清單風格 設為none不顯示
+	margin邊界 設為0
+	padding展開設定為0
+	white-space段落文本 設為nowrap 不斷行	
+	*/
+    min-height: 100%;	
+	list-style: none;     
+    margin: 0;
+    padding: 0; 
+    white-space: nowrap; 
+}
+
+/* 設定超連結 */
+a {	
+	/*
+	color文字顏色 設為#F26522 橙橘色
+	*/
+    color: #F26522;
+}
+
+/* 繪製 背景 */
+#Bg{
+	/*
+	position位置 設為absolute絕對位置
+	width全景寬度 設為502% 
+	height全景高度 設為100%
+	*/
+	position:absolute;
+	width:502%;
+	height:100%;
+	background: url(image/bg_Sky.png);
+	background-size:100%;
+	background-repeat:repeat; 
+	left:0%;
+	top:0%;/*84%*/
+	z-index:0;	   
+}
+
+/* 繪製 主角 */
+#Player{
+	position:fixed;
+	width:139px;
+	height:203px;
+	background: url(image/player_Rwalk1.png);
+	background-size:139px 203px;
+	background-repeat:no-repeat; 
+	left:35%;
+	bottom:0%;/*84%*/
+	z-index:3;
+	margin:-186px 0 0 -168px;	
+    -webkit-animation-iteration-count:infinite;	
+	-webkit-animation-duration:1s;	
+    -webkit-animation-delay:0s; 	
+}
+
+/* 動畫 人物右走 */
+@-webkit-keyframes RWalk{
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+      0% {			
+			background: url(image/player_Rwalk1.png);
+			background-size:139px 203px;
+		 }
+     50% {
+			background: url(image/player_Rwalk2.png);
+			background-size:139px 203px;			
+		 }
+    100% 
+		 {			
+			background: url(image/player_Rwalk1.png);
+			background-size:139px 203px;
+		 }
+}
+
+/* 動畫 人物左走 */
+@-webkit-keyframes LWalk{
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+      0% {			
+			background: url(image/player_Rwalk2.png);	
+			background-size:139px 203px;
+		 }
+     50% {
+			background: url(image/player_Rwalk1.png);
+			background-size:139px 203px;
+		 }
+    100% 
+		 {			
+			background: url(image/player_Rwalk2.png);
+			background-size:139px 203px;
+		 }
+}
+
+/* 繪製 豬 */
+#Pig {
+	position:fixed;
+	width:471px;
+	height:386px;
+	background: url(image/Pig1.png);
+	background-size:100%;
+	background-repeat:no-repeat; 
+	left:75%;
+	bottom:0%;/*84%*/
+	z-index:0;
+	margin:-186px 0 0 -168px;
+	
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:1s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 動畫 豬走路 */
+@-webkit-keyframes PigWalk{
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+      0% {			
+			background: url(image/Pig1.png);
+			background-size:100%;
+			width:471px;
+			height:386px;	
+		 }
+     50% {
+			background: url(image/Pig2.png);
+			background-size:100%;
+			width:471px;
+			height:386px;
+		 }
+    
+	100% {			
+			background: url(image/Pig1.png);
+			background-size:100%;
+			width:471px;
+			height:386px;
+		 }
+}
+
+/* 繪製 蝙蝠1 */
+.Bat1 {
+	position:absolute;
+	width:188px;
+	height:190px;
+	background: url(image/Bat1.png);
+	background-size:100%;
+	background-repeat:no-repeat; 
+	left:220%;
+	top:500px;/*84%*/
+	z-index:3;
+	margin:-186px 0 0 -168px;
+	-webkit-animation-name:BatFly1;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:2s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 繪製 蝙蝠2 */
+.Bat2 {
+	position:absolute;
+	width:188px;
+	height:190px;
+	background: url(image/Bat1.png);
+	background-size:100%;
+	background-repeat:no-repeat; 
+	left:220%;
+	top:600px;/*84%*/
+	z-index:3;
+	margin:-186px 0 0 -168px;
+	-webkit-animation-name:BatFly2;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:2s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 繪製 蝙蝠3 */
+.Bat3 {
+	position:absolute;
+	width:188px;
+	height:190px;
+	background: url(image/Bat1.png);
+	background-size:100%;
+	background-repeat:no-repeat; 
+	left:220%;
+	top:700px;/*84%*/
+	z-index:3;
+	margin:-186px 0 0 -168px;
+	-webkit-animation-name:BatFly3;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:2s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 動畫 蝙蝠1飛 */
+@-webkit-keyframes BatFly1 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {			
+		background: url(image/Bat1.png);
+		background-size:100%;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}	
+	
+	50% {
+		background: url(image/Bat2.png);
+		background-size:100%;	
+		-webkit-transform: translateX(-15px) translateY(-25px);
+	}		
+	
+	75% {
+		background: url(image/Bat3.png);
+		background-size:100%;	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+	
+    100% {			
+		background: url(image/Bat1.png);
+		background-size:100%;	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+}
+
+/* 動畫 蝙蝠2飛 */
+@-webkit-keyframes BatFly2 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {			
+		background: url(image/Bat1.png);
+		background-size:100%;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}	
+	
+	50% {
+		background: url(image/Bat2.png);
+		background-size:100%;	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}		
+	
+	75% {
+		background: url(image/Bat3.png);
+		background-size:100%;	
+		-webkit-transform: translateX(-15px) translateY(-25px);
+	}
+	
+    100% {			
+		background: url(image/Bat1.png);
+		background-size:100%;	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+}
+
+/* 動畫 蝙蝠3飛 */
+@-webkit-keyframes BatFly3 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {			
+		background: url(image/Bat1.png);
+		background-size:100%;
+		-webkit-transform: translateX(-15px) translateY(-25px);
+	}	
+	
+	50% {
+		background: url(image/Bat2.png);
+		background-size:100%;	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}		
+	
+	75% {
+		background: url(image/Bat3.png);
+		background-size:100%;	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+	
+    100% {			
+		background: url(image/Bat1.png);
+		background-size:100%;	
+		-webkit-transform: translateX(-15px) translateY(-25px);
+	}
+}
+
+/* 繪製 飛豬1 */
+#FlyPig1{
+	background:url(image/FlyPig.png);
+	background-repeat:no-repeat;
+	background-size:50%;
+	width:357px;
+	height:419px;
+	position:absolute;
+	top:12%; 
+	left:225%; 
+	z-index:2;
+	-webkit-animation-name:PigFly1;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:10s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 繪製 飛豬2 */
+#FlyPig2{
+	background:url(image/FlyPig.png);
+	background-repeat:no-repeat;
+	background-size:50%;
+	width:357px;
+	height:419px;
+	position:absolute;
+	top:5%; 
+	left:250%; 
+	z-index:2;
+	-webkit-animation-name:PigFly2;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:8s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 繪製 飛豬3 */
+#FlyPig3{
+	background:url(image/FlyPig.png);
+	background-repeat:no-repeat;
+	background-size:50%;
+	width:357px;
+	height:419px;
+	position:absolute;
+	top:20%; 
+	left:280%; 
+	z-index:2;
+	-webkit-animation-name:PigFly3;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:13s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 繪製 飛豬4 */
+#FlyPig4{
+	opacity:0.5;	
+	background:url(image/FlyPig.png);
+	background-repeat:no-repeat;
+	background-size:50%;
+	width:197px;
+	height:259px;
+	position:absolute;
+	top:28%; 
+	left:205%; 
+	z-index:1;	
+}
+
+/* 繪製 飛豬5 */
+#FlyPig5{
+	opacity:0.5;	
+	background:url(image/FlyPig.png);
+	background-repeat:no-repeat;
+	background-size:50%;
+	width:197px;
+	height:259px;
+	position:absolute;
+	top:40%; 
+	left:270%; 
+	z-index:1;	  
+}
+
+/* 繪製 飛豬6 */
+#FlyPig6{
+	opacity:0.7;	
+	background:url(image/FlyPig.png);
+	background-repeat:no-repeat;
+	background-size:50%;
+	width:125px;
+	height:187px;
+	position:absolute;
+	top:50%; 
+	left:245%; 
+	z-index:1;	 
+}
+
+#FlyPig7{
+	opacity:0.7;	
+	background:url(image/FlyPig.png);
+	background-repeat:no-repeat;
+	background-size:50%;
+	width:277px;
+	height:339px;
+	position:absolute;
+	top:30%; 
+	left:325%; 
+	z-index:1;	 
+}
+
+/* 繪製 飛豬文字排版 */
+#FlyPigText{	
+	position:absolute;	
+	top:225px; 
+	left:10%; 
+}
+
+/* 動畫 豬1飛 */
+@-webkit-keyframes PigFly1 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {		
+		opacity:0.8;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}	
+	
+	50% {
+		opacity:1;	
+		-webkit-transform: translateX(-40px) translateY(-5px);
+	}		
+	
+	75% {
+		opacity:0.6;
+		-webkit-transform: translateX(-30px) translateY(0px);
+	}
+	
+    100% {			
+		opacity:1;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+}
+
+/* 動畫 豬2飛 */
+@-webkit-keyframes PigFly2 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {		
+		opacity:1;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}	
+	
+	50% {
+		opacity:.8;	
+		-webkit-transform: translateX(-30px) translateY(0px);
+	}		
+	
+	75% {
+		opacity:.6;
+		-webkit-transform: translateX(-40px) translateY(-5px);
+	}
+	
+    100% {			
+		opacity:1;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+}
+
+/* 動畫 豬3飛 */
+@-webkit-keyframes PigFly3 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {		
+		opacity:1;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}	
+	
+	50% {
+		opacity:.5;	
+		-webkit-transform: translateX(-50px) translateY(0px);
+	}		
+	
+	75% {
+		opacity:1;
+		-webkit-transform: translateX(-5px) translateY(-40px);
+	}
+	
+    100% {			
+		opacity:.8;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+}
+
+/* 繪製 氣球1 */
+#Balloon1{
+	background:url(image/Balloon.png);	
+	background-repeat:no-repeat;
+	background-size:100%;
+	width:130px;
+	height:410px;
+	position:absolute;
+	top:14%; 
+	left:350%; 
+	z-index:2;
+	-webkit-animation-name:BalloonFly1;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:10s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 繪製 氣球2 */
+#Balloon2{
+	background:url(image/Balloon.png);
+	background-repeat:no-repeat;
+	background-size:100%;
+	width:130px;
+	height:410px;
+	position:absolute;
+	top:28%; 
+	left:370%; 
+	z-index:2;
+	-webkit-animation-name:BalloonFly2;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:15s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 繪製 氣球3 */
+#Balloon3{
+	background:url(image/Balloon.png);
+	background-repeat:no-repeat;
+	background-size:100%;
+	width:130px;
+	height:410px;
+	position:absolute;
+	top:18%; 
+	left:390%; 
+	z-index:2;
+	-webkit-animation-name:BalloonFly3;
+    -webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:20s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 動畫 氣球1飛 */
+@-webkit-keyframes BalloonFly1 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}	
+	
+	50% {
+		-webkit-transform: translateX(-10px) translateY(-40px);
+	}		
+	
+	75% {
+		-webkit-transform: translateX(10px) translateY(-30px);
+	}
+	
+    100% {	
+		-webkit-transform: translateX(px) translateY(0px);
+	}
+}
+
+/* 動畫 氣球2飛 */
+@-webkit-keyframes BalloonFly2 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}	
+	
+	50% {
+		-webkit-transform: translateX(-40px) translateY(-60px);
+	}		
+	
+	75% {
+		-webkit-transform: translateX(-10px) translateY(-10px);
+	}
+	
+	30% {
+		-webkit-transform: translateX(-10px) translateY(50px);
+	}
+	
+    100% {	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+}
+
+/* 動畫 氣球3飛 */
+@-webkit-keyframes BalloonFly3 {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}	
+	
+	50% {
+		-webkit-transform: translateX(0px) translateY(-60px);
+	}		
+	
+	75% {
+		-webkit-transform: translateX(-50px) translateY(-10px);
+	}
+	
+    100% {		
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+}
+
+/* 繪製 氣球文字排版 */
+#BalloonText{	
+	position:absolute;	
+	top:50px; 
+	left:20%; 
+}
+
+/* 繪製 小鳥 */
+#Bird{
+	background-image:url(image/Bird1.png);	
+	background-size:100%;
+	background-repeat: no-repeat;   
+	width:210px; 
+	height:175px; 
+	position:absolute; 
+	top:10%; 
+	left:395%; 
+	z-index:0;
+	-webkit-animation-name:BirdFly;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:10s;
+    -webkit-animation-delay:0s; 
+}
+
+/* 動畫 小鳥飛 */
+@-webkit-keyframes BirdFly {
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+	0% {			
+		background: url(image/Bird3.png);
+		background-size:100%;
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+
+	10% {
+		background: url(image/Bird4.png);
+		background-size:100%;	
+	}
+	
+	20% {
+		background: url(image/Bird3.png);
+		background-size:100%;	
+	}	
+
+	30% {
+		background: url(image/Bird4.png);
+		background-size:100%;
+	}
+	
+	40% {
+		background: url(image/Bird3.png);
+		background-size:100%;	
+	}
+	
+	50% {
+		background: url(image/Bird2.png);
+		background-size:100%;	
+		-webkit-transform: translateX(-760px) translateY(-20px);
+	}
+	
+	60% {
+		background: url(image/Bird1.png);
+		background-size:100%;			
+	}
+	
+	70% {
+		background: url(image/Bird2.png);
+		background-size:100%;
+	}
+	
+	80% {
+		background: url(image/Bird1.png);
+		background-size:100%;
+	}
+	
+	90% {			
+		background: url(image/Bird2.png);
+		background-size:100%;
+	}
+	
+    100% {			
+		background: url(image/Bird1.png);
+		background-size:100%;	
+		-webkit-transform: translateX(0px) translateY(0px);
+	}
+}
+
+/* 繪製 恐龍 */
+#Dinosaur{
+	background-image:url(image/Dinosaur.png);	
+	background-size:100%;
+	background-repeat: no-repeat; 
+	width:650px; 
+	height:550px; 
+	position:absolute; 
+	bottom:4%; 
+	left:355%; 
+	z-index:0;
+}
+
+/* 繪製 長頸鹿 */
+#Giraffe{
+	background-image:url(image/Giraffe.png);	
+	background-size:100%;
+	background-repeat: no-repeat;   
+	width:470px; 
+	height:570px; 
+	position:absolute; 
+	bottom:4%;
+	left:425%; 
+	z-index:0;
+}
+
+/* 繪製 地板1 */
+#Floor1{
+	background-image:url(image/Floor1.png); 
+	background-repeat: repeat-x;   
+	width:501%; 
+	height:20px; 
+	position:absolute; 
+	bottom:0%; 
+	left:0px; 
+	z-index:1;
+}
+
+/* 繪製 地板2 */
+#Floor2{
+	background-image:url(image/Floor2.png); 
+	background-repeat: repeat-x;   
+	width:509%; 
+	height:100px; 
+	position:absolute; 
+	bottom:2%; 
+	left:-100px; 
+	z-index:3;
+}
+
+/* 繪製 草1 */
+#Grass1{
+	background-image:url(image/fg_Grass.png);
+	background-repeat: repeat-x;   
+	width:502.5%; 
+	height:10%; 
+	position:absolute; 
+	bottom:2%; 
+	left:-20px; 
+	z-index:1;
+	-webkit-animation-name:Grass1;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:8s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 動畫 草1 */
+@-webkit-keyframes Grass1{
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+      0% {			
+			opacity:1;			
+		 }
+     50% {
+			opacity:0.2;			 			
+		 }
+    100% 
+		 {			
+			opacity:1;			
+		 }
+}
+
+/* 繪製 草2 */
+#Grass2{
+	background-image:url(image/fg_Grass.png); 
+	background-repeat: repeat-x;   
+	width:502.5%; 
+	height:10%; 
+	position:absolute; 
+	bottom:2%; 
+	left:-60px; 
+	z-index:1;
+	-webkit-animation-name:Grass2;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:8s;
+    -webkit-animation-delay:0s;    
+}
+
+/* 動畫 草2 */
+@-webkit-keyframes Grass2{
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+      0% {			
+			opacity:0.2;			
+		 }
+     50% {
+			opacity:1;			 			
+		 }
+    100% 
+		 {			
+			opacity:0.2;			
+		 }
+}
+
+/* 前景對話框 */
+#Speak{
+	background-image:url(image/Speak.png);
+	background-repeat:no-repeat; 
+	background-size:100%;  
+	width:150px; 
+	height:0px; 
+	margin:-50px auto auto 450px;
+	z-index:3;
+}
+
+/* 前景洞窟 */
+#Cave{
+	background-image:url(image/Cave.png);
+	background-repeat:no-repeat; 
+	background-size:40%;  
+	width:235%; 
+	height:50%; 
+	position:absolute; 
+	top:50%; 
+	left:175%; 
+	z-index:3;
+}
+
+/* 繪製 柵欄1 */
+#Fences1{
+	background-image:url(image/Fences.png);	
+	background-repeat:repeat-x; 
+	background-size:5% 120px;  
+	width:110%; 
+	height:120px; 
+	position:absolute; 
+	bottom:3%; 
+	left:0%; 
+	z-index:2;
+}
+
+/* 繪製 柵欄2 */
+#Fences2{
+	background-image:url(image/Fences.png);	
+	background-repeat:repeat-x; 
+	background-size:5% 120px;  
+	width:100%; 
+	height:120px; 
+	position:absolute; 
+	bottom:3%; 
+	left:401%; 
+	z-index:2;
+}
+
+/* 繪製 南瓜1 */
+#Pumpkin1{
+	background-image:url(image/Pumpkin1.png);
+	
+	background-repeat:no-repeat; 	
+	background-size:100%;
+	width:200px; 
+	height:250px;  	
+	position:absolute; 
+	bottom:0%; 
+	left:10%; 
+	z-index:3;
+}
+
+/* 繪製 南瓜2 */
+#Pumpkin2{
+	background-image:url(image/Pumpkin2.png);		
+	background-position:0% 75%;
+	background-repeat:no-repeat; 
+	background-size:100%; 
+	width:150px; 
+	height:180px; 
+	position:absolute; 
+	bottom:0%;  
+	left:90%; 
+	z-index:3;
+}
+
+/* 背景 */
+/* 繪製 背景雲1 */
+#bg_Cloud1{
+	opacity:0.6;	
+	position:absolute; 
+	top:13%; 
+	left:180%; 
+	z-index:0;
+}
+
+/* 繪製 背景雲2 */
+#bg_Cloud2{
+	opacity:0.6;	
+	position:absolute; 
+	top:10%; 
+	left:230%; 
+	z-index:0;
+}
+
+/* 繪製 背景雲3 */
+#bg_Cloud3{
+	opacity:0.6;	
+	position:absolute; 
+	top:25%; 
+	left:270%; 
+	z-index:0;
+}
+
+/* 繪製 背景雲4 */
+#bg_Cloud4{
+	opacity:0.7;	
+	position:absolute; 
+	top:18%; 
+	left:340%; 
+	z-index:0;
+}
+
+/* 繪製 背景雲5 */
+#bg_Cloud5{
+	opacity:0.9;	
+	position:absolute; 
+	top:5%; 
+	left:370%; 
+	z-index:1;
+}
+
+/* 繪製 背景雲6 */
+#bg_Cloud6{
+	opacity:0.7;	
+	position:absolute; 
+	top:10%; 
+	left:390%; 
+	z-index:0;
+}
+
+/* 繪製 背景雲7 */
+#bg_Cloud7{
+	opacity:0.7;	
+	position:absolute; 
+	top:10%; 
+	left:445%; 
+	z-index:0;
+}
+
+/* 繪製 背景雲8 */
+#bg_Cloud8{
+	opacity:0.9;	
+	position:absolute; 
+	top:5%; 
+	left:470%; 
+	z-index:1;
+}
+
+/* 繪製 背景雲9 */
+#bg_Cloud9{
+	opacity:0.7;	
+	position:absolute; 
+	top:20%; 
+	left:480%; 
+	z-index:0;
+}
+
+/* 繪製 背景雲10 */
+#bg_Cloud10{
+	opacity:0.7;	
+	position:absolute; 
+	top:10%; 
+	left:55%; 
+	z-index:0;
+}
+
+/* 標題 */
+/* 繪製 標題雲 */
+.Cloud{
+background:url(image/Cloud.png);
+background-size:100%;
+width:380px;
+height:200px;
+}
+
+/* 標題文字排版 */
+.title{
+line-height:170px;
+}
+
+/* 標題雲1排版 */
+#Cloud1 {
+	position:absolute;
+	top:5%;	
+	left:5%;	
+}
+
+/* 標題雲2排版 */
+#Cloud2 {
+	position:absolute;
+	top:5%;
+	left:106%;
+}
+
+/* 標題雲3排版 */
+#Cloud3 {
+	position:absolute;
+	top:5%;
+	left:203%;	
+}
+
+/* 標題雲4排版 */
+#Cloud4 {
+	position:absolute;
+	top:5%;	
+	left:321%;
+	z-index:1;
+}
+
+/* 標題雲5排版 */
+#Cloud5 {
+	position:absolute;
+	top:5%;	
+	left:415%;	
+}
+
+
+/* 內容 */
+/* 繪製 內容1 */
+#content1 {
+	position:absolute;
+	top:30%;	
+	left:106%;
+}
+
+/* 繪製 內容2 */
+#content2 {
+	position:absolute;
+	top:45%;	
+	left:106%;
+}
+
+/* 繪製 內容3 */
+#content3 {
+	position:absolute;
+	top:60%;	
+	left:106%;
+}
+
+/* 繪製 內容4 */
+#content4 {
+	position:absolute;
+	top:50%;	
+	left:18%;
+	-webkit-animation-name:content4;
+	-webkit-animation-iteration-count:infinite;
+	-webkit-animation-duration:3s;
+    -webkit-animation-delay:0s;
+}
+
+/* 動畫 內容4 */
+@-webkit-keyframes content4{
+	/*
+	%數為動畫的時間軸長度百分比
+	*/
+      0% {			
+			opacity:1;			
+		 }
+     50% {
+			opacity:0.2;			 			
+		 }
+    100% 
+		 {			
+			opacity:1;			
+		 }
+}
+
+/* ===== Scales Personal Dreamcore Theme v2 ===== */
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Kosugi+Maru&display=swap');
+
+html, body {
+    background: linear-gradient(180deg, #f8f2f8 0%, #eee9f4 52%, #f7f0ea 100%) !important;
+    font-family: 'Zen Maru Gothic','Kosugi Maru','Microsoft JhengHei','PingFang TC',sans-serif !important;
+    color: #564c61 !important;
+    letter-spacing: 1.2px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(255,255,255,.62), transparent 19%),
+      radial-gradient(circle at 65% 12%, rgba(200,188,220,.25), transparent 25%),
+      radial-gradient(circle at 88% 45%, rgba(255,255,255,.50), transparent 20%);
+}
+
+h1, h2, h3, .title, #Title, #title,
+#content h1, #content h2, #content h3,
+font, strong, b {
+    font-family: 'Zen Maru Gothic','Microsoft JhengHei',sans-serif !important;
+    color: #62527f !important;
+    font-weight: 900 !important;
+    text-shadow:
+      0 0 8px rgba(255,255,255,.95),
+      0 0 18px rgba(158,138,185,.42),
+      2px 2px 0 rgba(255,255,255,.50) !important;
+    letter-spacing: 3px !important;
+}
+
+p, a, span, li, div {
+    font-family: 'Zen Maru Gothic','Microsoft JhengHei',sans-serif !important;
+}
+
+a { color: #83719f !important; }
+a:hover {
+    color: #a886be !important;
+    text-shadow: 0 0 10px rgba(168,134,190,.55);
+}
+
+img {
+    filter: drop-shadow(0 0 6px rgba(70,60,85,.18));
+}
+
+.section, .box, .panel, .work, .skill, .about, table, td {
+    border-color: rgba(98,82,127,.18) !important;
+    background-color: rgba(255,255,255,.18) !important;
+}
+
+
+
+
+/* ===== Scales Dreamcore v3 修正版：濃郁配色 + 移除大便蛇比例 ===== */
+html, body {
+    background: linear-gradient(180deg, #f0d9f1 0%, #dfccec 45%, #f6e8ef 100%) !important;
+    color: #5e4a7b !important;
+}
+
+#Bg {
+    filter: saturate(1.18) contrast(1.03);
+}
+
+#title .title,
+font.title,
+#content1, #content2, #content3,
+#FlyPigText, #BalloonText {
+    color: #72558f !important;
+    text-shadow: 0 0 8px #fff, 0 0 18px rgba(160, 115, 210, .55) !important;
+}
+
+/* 雲朵眼睛：不要太密、不要太淡 */
+#bg_Cloud img {
+    opacity: .82 !important;
+    filter: drop-shadow(0 0 6px rgba(90,70,120,.25));
+}
+
+/* 角色附近的蛇：小一點，不要變柱子 */
+#Pig {
+    background-size: 70% !important;
+    width: 230px !important;
+    height: 185px !important;
+    bottom: 5% !important;
+    left: 115% !important;
+    z-index: 3 !important;
+    opacity: .92 !important;
+}
+
+/* 飛蛇/蝴蝶不要大爆炸 */
+#FlyPig1, #FlyPig2, #FlyPig3 {
+    width: 150px !important;
+    height: 150px !important;
+    background-size: contain !important;
+    opacity: .78 !important;
+    z-index: 2 !important;
+}
+
+#FlyPig1 { top: 19% !important; left: 145% !important; }
+#FlyPig2 { top: 14% !important; left: 215% !important; }
+#FlyPig3 { top: 24% !important; left: 285% !important; }
+
+#FlyPig4, #FlyPig5, #FlyPig6, #FlyPig7 {
+    width: 95px !important;
+    height: 120px !important;
+    background-size: contain !important;
+    opacity: .45 !important;
+}
+
+/* 原本恐龍位：蝴蝶縮小放地景，不要變 BOSS */
+#Dinosaur {
+    width: 230px !important;
+    height: 190px !important;
+    bottom: 9% !important;
+    left: 335% !important;
+    background-size: contain !important;
+    z-index: 1 !important;
+    opacity: .75 !important;
+}
+
+/* 原本長頸鹿位：蛇縮小，不要站成黑色柱子 */
+#Giraffe {
+    width: 190px !important;
+    height: 220px !important;
+    bottom: 7% !important;
+    left: 418% !important;
+    background-size: contain !important;
+    z-index: 1 !important;
+    opacity: .82 !important;
+}
+
+/* 氣球改蛇：保持小裝飾 */
+#Balloon1, #Balloon2, #Balloon3 {
+    width: 90px !important;
+    height: 135px !important;
+    background-size: contain !important;
+    opacity: .65 !important;
+}
+
+#Balloon1 { top: 16% !important; left: 330% !important; }
+#Balloon2 { top: 30% !important; left: 365% !important; }
+#Balloon3 { top: 20% !important; left: 395% !important; }
+
+/* 鳥類換成小蝴蝶 */
+#Bird {
+    width: 120px !important;
+    height: 90px !important;
+    background-size: contain !important;
+    opacity: .55 !important;
+    top: 12% !important;
+    left: 395% !important;
+}
+
+/* 花朵地景不要太滿 */
+#Pumpkin1, #Pumpkin2 {
+    opacity: .72 !important;
+    filter: drop-shadow(0 0 5px rgba(100,80,120,.18));
+}
+
+
+
+
+/* ===== Scales Snake Animation 修正版 ===== */
+/* 隱藏醜貓軍團與原本飛豬物件 */
+#Pig,
+#FlyPig1, #FlyPig2, #FlyPig3, #FlyPig4, #FlyPig5, #FlyPig6, #FlyPig7,
+#Balloon1, #Balloon2, #Balloon3 {
+    display: none !important;
+}
+
+/* 蝴蝶保留前景飛舞感 */
+#Dinosaur {
+    width: 260px !important;
+    height: 210px !important;
+    bottom: 12% !important;
+    left: 335% !important;
+    background-size: contain !important;
+    z-index: 3 !important;
+    opacity: .86 !important;
+}
+
+#Bird {
+    width: 140px !important;
+    height: 110px !important;
+    top: 12% !important;
+    left: 388% !important;
+    opacity: .75 !important;
+    z-index: 3 !important;
+}
+
+/* 用三張蛇做扭動動畫 */
+#SnakeWalk {
+    background-image: url(image/SnakeWalk1.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 210px;
+    height: 230px;
+    position: absolute;
+    bottom: 4%;
+    left: 178%;
+    z-index: 4;
+    opacity: .95;
+    -webkit-animation-name: SnakeWalkAnim;
+    -webkit-animation-duration: 1.05s;
+    -webkit-animation-iteration-count: infinite;
+    animation-name: SnakeWalkAnim;
+    animation-duration: 1.05s;
+    animation-iteration-count: infinite;
+    filter: drop-shadow(0 0 8px rgba(90,70,120,.24));
+}
+
+@-webkit-keyframes SnakeWalkAnim {
+    0% {
+        background-image: url(image/SnakeWalk1.png);
+        -webkit-transform: translateX(0px) translateY(0px) scale(.92);
+    }
+    33% {
+        background-image: url(image/SnakeWalk2.png);
+        -webkit-transform: translateX(16px) translateY(-3px) scale(.95);
+    }
+    66% {
+        background-image: url(image/SnakeWalk3.png);
+        -webkit-transform: translateX(32px) translateY(0px) scale(.92);
+    }
+    100% {
+        background-image: url(image/SnakeWalk1.png);
+        -webkit-transform: translateX(0px) translateY(0px) scale(.92);
+    }
+}
+
+@keyframes SnakeWalkAnim {
+    0% {
+        background-image: url(image/SnakeWalk1.png);
+        transform: translateX(0px) translateY(0px) scale(.92);
+    }
+    33% {
+        background-image: url(image/SnakeWalk2.png);
+        transform: translateX(16px) translateY(-3px) scale(.95);
+    }
+    66% {
+        background-image: url(image/SnakeWalk3.png);
+        transform: translateX(32px) translateY(0px) scale(.92);
+    }
+    100% {
+        background-image: url(image/SnakeWalk1.png);
+        transform: translateX(0px) translateY(0px) scale(.92);
+    }
+}
+
+/* 背景濃一點 */
+html, body {
+    background: linear-gradient(180deg, #efd7f0 0%, #dec7ed 48%, #f5e4ef 100%) !important;
+}
+
+
+
+/* ===== Scales Dreamcore Story Makeover ===== */
+body{
+    background:#f6f2ed !important;
+    font-family:"Microsoft JhengHei","Noto Sans TC",Arial,sans-serif !important;
+}
+#Bg{
+    background:url(image/bg_dream_paper.png) repeat !important;
+    background-size:auto 100% !important;
+}
+#RainBow,#Dinosaur,#Giraffe,#Fences1,#Fences2,#Pig,#Bat1,#Bat2,#Bat3,#Bat4,#Bat5,#Bat6,#Bat7,#Bat8,#Bat9,#Bat10,#Pumpkin1,#Pumpkin2,#FlyPig4,#FlyPig5,#FlyPig6,#FlyPig7,#Bird,#Cave{
+    display:none !important;
+}
+#Floor1,#Floor2{
+    background:url(image/grass_scrapbook.png) repeat-x bottom left !important;
+    background-size:auto 190px !important;
+    height:210px !important;
+    bottom:0 !important;
+    opacity:.95;
+}
+#Grass1,#Grass2{
+    background:url(image/grass_scrapbook.png) repeat-x bottom left !important;
+    background-size:auto 150px !important;
+    opacity:.72;
+}
+#content4{
+    color:#58664a !important;
+    background:#eee3cc;
+    border:1px dashed #758264;
+    padding:10px 18px;
+    transform:rotate(-1.5deg);
+    left:455px !important;
+    top:560px !important;
+    position:absolute !important;
+    font-size:24px !important;
+    letter-spacing:3px;
+    z-index:8;
+}
+.Cloud{
+    background:url(image/torn_note.png) no-repeat center center !important;
+    background-size:100% 100% !important;
+    min-width:420px;
+    min-height:150px;
+    opacity:.98;
+}
+.title, #content1,#content2,#content3,#FlyPigText,#BalloonText{
+    color:#4e5f3f !important;
+    font-weight:900 !important;
+    letter-spacing:6px !important;
+    text-shadow:none !important;
+    background:#f7efd9;
+    padding:10px 18px;
+    box-shadow:0 4px 0 rgba(82,91,65,.15);
+    border:1px solid rgba(82,91,65,.22);
+    transform:rotate(-2deg);
+    display:inline-block;
+}
+#Cloud1{ left:150px !important; top:70px !important; transform:rotate(-3deg) !important; }
+#Cloud2{ left:1380px !important; top:115px !important; transform:rotate(2deg) !important; }
+#Cloud3{ left:2500px !important; top:90px !important; transform:rotate(-2deg) !important; }
+#Cloud4{ left:3600px !important; top:130px !important; transform:rotate(2deg) !important; }
+#Cloud5{ left:4620px !important; top:110px !important; transform:rotate(-1deg) !important; min-width:620px; }
+#content1{ left:1530px !important; top:300px !important; position:absolute !important; font-size:46px !important; transform:rotate(2deg); }
+#content2{ left:1810px !important; top:390px !important; position:absolute !important; font-size:46px !important; transform:rotate(-3deg); }
+#content3{ left:2100px !important; top:310px !important; position:absolute !important; font-size:46px !important; transform:rotate(1deg); }
+
+#bg_Cloud img{
+    content:url(image/cloud_eye_story.png);
+    object-fit:contain;
+    filter: drop-shadow(9px 13px 0 rgba(76,91,61,.20));
+    animation:floaty 4.5s ease-in-out infinite alternate;
+}
+#bg_Cloud2,#bg_Cloud6,#bg_Cloud10{ transform:scale(.65) rotate(3deg); opacity:.82; }
+#bg_Cloud3,#bg_Cloud8{ transform:scale(.5) rotate(-5deg); opacity:.75; }
+#bg_Cloud5,#bg_Cloud7,#bg_Cloud9{ transform:scale(.42) rotate(7deg); opacity:.65; }
+
+#dreamLogo{
+    position:absolute; left:660px; top:85px; width:310px; height:170px;
+    background:url(image/scales_logo_cutout.png) no-repeat center/contain;
+    z-index:5; filter: drop-shadow(5px 8px 0 rgba(80,91,63,.14));
+    transform:rotate(-2deg);
+}
+#storySnake{
+    position:fixed; left:51%; bottom:78px; width:130px; height:190px;
+    background:url(image/snake_friend_cutout.png) no-repeat center/contain;
+    z-index:6; transform:rotate(4deg);
+    animation:snakeBob 1.8s ease-in-out infinite alternate;
+}
+#storyButterfly{
+    position:fixed; left:64%; bottom:215px; width:115px; height:100px;
+    background:url(image/butterfly_cutout.png) no-repeat center/contain;
+    z-index:7; transform:rotate(12deg);
+    animation:butterFly 2s ease-in-out infinite alternate;
+}
+#storyButterfly2{
+    position:absolute; left:3850px; top:310px; width:150px; height:125px;
+    background:url(image/butterfly_cutout.png) no-repeat center/contain;
+    z-index:6; transform:rotate(-16deg);
+    opacity:.9;
+}
+#scrapGrassA,#scrapGrassB{
+    position:absolute; height:170px; width:1050px; background:url(image/grass_scrapbook.png) repeat-x bottom/auto 150px;
+    z-index:2; opacity:.9;
+}
+#scrapGrassA{ left:550px; bottom:0; transform:rotate(.5deg); }
+#scrapGrassB{ left:3000px; bottom:0; transform:rotate(-.8deg); }
+#stationeryA,#stationeryB{
+    position:absolute; width:420px; height:220px; background:url(image/pencil_eraser.png) no-repeat center/contain; z-index:5; opacity:.95;
+}
+#stationeryA{ left:930px; top:455px; transform:rotate(-9deg); }
+#stationeryB{ left:4200px; top:470px; transform:rotate(6deg); }
+#gridPaperA,#gridPaperB{
+    position:absolute; width:450px; height:300px; background:url(image/grid_paper.png) no-repeat center/contain; z-index:1; opacity:.85;
+}
+#gridPaperA{ left:1120px; top:185px; transform:rotate(4deg); }
+#gridPaperB{ left:3250px; top:245px; transform:rotate(-7deg); }
+.paperText{
+    position:absolute; z-index:9; color:#4e5f3f; background:#f7efd9;
+    border:1px solid rgba(79,92,62,.28); padding:10px 18px;
+    font-size:28px; font-weight:900; letter-spacing:4px;
+    box-shadow:0 5px 0 rgba(82,91,65,.14);
+}
+#storyText1{ left:730px; top:315px; transform:rotate(-5deg); }
+#storyText2{ left:980px; top:370px; transform:rotate(4deg); }
+#storyText3{ left:1260px; top:465px; transform:rotate(-2deg); }
+#tornNoteA{ left:2580px; top:310px; transform:rotate(2deg); font-size:36px; }
+#tornNoteB{ left:3650px; top:390px; transform:rotate(-3deg); font-size:34px; }
+
+#moonA,#moonB,#star1,#star2,#star3,#star4{
+    position:absolute; z-index:4; color:#596845; font-weight:bold; opacity:.95;
+    filter:drop-shadow(3px 3px 0 rgba(89,104,69,.14));
+}
+#moonA{ left:1320px; top:170px; font-size:85px; transform:rotate(-12deg); }
+#moonB{ left:4550px; top:360px; font-size:78px; transform:rotate(8deg); }
+#star1{ left:520px; top:120px; font-size:42px; }
+#star2{ left:1680px; top:210px; font-size:36px; }
+#star3{ left:2900px; top:165px; font-size:48px; }
+#star4{ left:4100px; top:210px; font-size:40px; }
+
+#FlyPig1,#FlyPig2,#FlyPig3,#Balloon1,#Balloon2,#Balloon3{
+    background:none !important;
+    width:auto !important; height:auto !important;
+    padding:0; text-decoration:none;
+}
+#FlyPig1{ left:3520px !important; top:260px !important; }
+#FlyPig2{ left:3830px !important; top:315px !important; }
+#FlyPig3{ left:4140px !important; top:260px !important; }
+#Balloon1{ left:4650px !important; top:310px !important; }
+#Balloon2{ left:4930px !important; top:370px !important; }
+#Balloon3{ left:5200px !important; top:315px !important; }
+
+#Player{
+    filter:drop-shadow(6px 8px 0 rgba(75,83,62,.18));
+    bottom:0 !important;
+    z-index:7 !important;
+}
+#SnakeWalk{
+    opacity:.35 !important;
+}
+@keyframes floaty{ from{margin-top:0} to{margin-top:22px} }
+@keyframes snakeBob{ from{transform:translateY(0) rotate(3deg)} to{transform:translateY(-13px) rotate(-2deg)} }
+@keyframes butterFly{ from{transform:translateY(0) rotate(8deg)} to{transform:translateY(-35px) translateX(25px) rotate(-8deg)} }
+
+
+/* User requested title collage */
+#Cloud1{
+    width:1200px !important;
+    height:520px !important;
+    background:url(image/resume_title_collage.png) center center/contain no-repeat !important;
+    left:40px !important;
+    top:20px !important;
+}
+#Cloud1 .title{
+    display:none !important;
+}
+
+/* Bigger eye clouds */
+.Cloud{
+    width:700px !important;
+    height:380px !important;
+}
+#Cloud2,#Cloud3,#Cloud4{
+    transform:scale(1.15) !important;
+}
+#Cloud5{
+    width:900px !important;
+    height:480px !important;
+}
+
+
+/* ===== Graduation-level Dreamcore Homepage ===== */
+#Cloud1{
+    background:none !important;
+    width:1px !important;
+    height:1px !important;
+    left:-9999px !important;
+    top:-9999px !important;
+}
+#Cloud1 .title{ display:none !important; }
+
+#heroNameCollage{
+    position:absolute;
+    left:120px;
+    top:45px;
+    width:1180px;
+    height:330px;
+    background:url(image/name_collage_li_xinyi.png) center/contain no-repeat;
+    z-index:7;
+    filter:drop-shadow(12px 16px 0 rgba(73,85,57,.16));
+    transform:rotate(-1deg);
+}
+#heroSubtitle{
+    position:absolute;
+    left:330px;
+    top:360px;
+    z-index:9;
+    font-size:30px;
+    letter-spacing:4px;
+    padding:14px 24px;
+    background:#f6eddc;
+    color:#4d5d3d;
+    border:1px solid rgba(76,91,61,.28);
+    box-shadow:7px 8px 0 rgba(73,85,57,.14);
+    transform:rotate(1.5deg);
+}
+#heroCloudEye{
+    position:absolute;
+    left:70px;
+    top:220px;
+    width:410px;
+    height:250px;
+    background:url(image/cloud_eye_cutout.png) center/contain no-repeat;
+    z-index:8;
+    filter:drop-shadow(10px 12px 0 rgba(73,85,57,.14));
+    transform:rotate(-4deg);
+}
+#heroLogo{
+    position:absolute;
+    left:790px;
+    top:255px;
+    width:260px;
+    height:135px;
+    background:url(image/scales_logo_cutout.png) center/contain no-repeat;
+    z-index:8;
+    opacity:.92;
+    filter:drop-shadow(6px 8px 0 rgba(73,85,57,.12));
+    transform:rotate(3deg);
+}
+#heroMoon{
+    position:absolute;
+    left:1185px;
+    top:90px;
+    width:160px;
+    height:160px;
+    background:url(image/home_moon.png) center/contain no-repeat;
+    z-index:6;
+    opacity:.9;
+    transform:rotate(10deg);
+}
+#heroDecorA,#heroDecorB{
+    position:absolute;
+    background:url(image/home_float_decor.png) center/contain no-repeat;
+    width:900px;
+    height:450px;
+    z-index:2;
+    opacity:.55;
+    pointer-events:none;
+}
+#heroDecorA{
+    left:25px;
+    top:15px;
+    transform:rotate(2deg);
+}
+#heroDecorB{
+    left:650px;
+    top:190px;
+    transform:rotate(-6deg) scale(.8);
+}
+#heroButterflyA,#heroButterflyB{
+    position:absolute;
+    background:url(image/butterfly_cutout.png) center/contain no-repeat;
+    z-index:10;
+    filter:drop-shadow(5px 6px 0 rgba(73,85,57,.15));
+}
+#heroButterflyA{
+    left:1060px;
+    top:38px;
+    width:135px;
+    height:110px;
+    transform:rotate(16deg);
+    animation:heroFlyA 2.4s ease-in-out infinite alternate;
+}
+#heroButterflyB{
+    left:260px;
+    top:285px;
+    width:115px;
+    height:95px;
+    transform:rotate(-18deg);
+    animation:heroFlyB 2.1s ease-in-out infinite alternate;
+}
+@keyframes heroFlyA{
+    from{ transform:translateY(0) rotate(16deg); }
+    to{ transform:translateY(-18px) translateX(14px) rotate(5deg); }
+}
+@keyframes heroFlyB{
+    from{ transform:translateY(0) rotate(-18deg); }
+    to{ transform:translateY(-14px) translateX(-10px) rotate(-6deg); }
+}
+
+/* Bigger eye clouds across the site */
+.Cloud{
+    width:760px !important;
+    height:430px !important;
+    background-size:contain !important;
+}
+#Cloud2,#Cloud3,#Cloud4{
+    transform:scale(1.2) !important;
+}
+#Cloud5{
+    width:980px !important;
+    height:520px !important;
+}
+#bg_Cloud img{
+    opacity:.62 !important;
+}
+#bg_Cloud1{ width:600px !important; }
+#bg_Cloud2{ width:650px !important; }
+#bg_Cloud4{ width:670px !important; }
+#bg_Cloud6{ width:660px !important; }
+#bg_Cloud8{ width:560px !important; }
+
+/* reduce old homepage title clutter */
+#title .Cloud:first-child{
+    pointer-events:none;
+}
